@@ -1,0 +1,55 @@
+nohup: 忽略输入
+INFO:     Started server process [1731419]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8898 (Press CTRL+C to quit)
+🚀 流程图服务启动：尝试复用向量库和嵌入模型…
+✅ 向量库已就绪，正在进行模型预热…
+✅ 嵌入模型预热完成
+⏱️ 启动初始化耗时 9.44s
+INFO:     10.138.50.58:43168 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:56722 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:38026 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:53838 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:51564 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:45856 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:58838 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:52552 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:52928 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:48710 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:48712 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:38442 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:49656 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:56792 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:41068 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:52358 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:42718 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:51704 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:34860 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:49322 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:34096 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:39548 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:55272 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:53624 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:52480 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:46204 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:49316 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:51508 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:37208 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:47344 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:34152 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:33014 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:40440 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:38654 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:35060 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:39818 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:34618 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:38334 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:60172 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:38916 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:47250 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:34348 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:33846 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:35678 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:33846 - "POST /api/flowchart HTTP/1.1" 200 OK
+INFO:     10.138.50.58:53050 - "POST /api/flowchart HTTP/1.1" 200 OK
